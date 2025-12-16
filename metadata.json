@@ -1,0 +1,7 @@
+{
+  "name": "Tina - Project Assistant",
+  "description": "An interactive AI assistant that helps you flesh out your project ideas through real-time conversation. It transcribes your discussion, generates a structured project plan with to-dos, and allows you to export your plan.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
